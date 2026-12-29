@@ -1,0 +1,6 @@
+project: savantenvs/avalanchego
+target: fuzz_merkledb_proofs
+cmds:
+  - cmd: /mayhem/fuzz_merkledb_proofs
+    libfuzzer: true
+    timeout: 10

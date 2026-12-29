@@ -1,0 +1,6 @@
+project: savantenvs/avalanchego
+target: fuzz_string_decoders
+cmds:
+  - cmd: /mayhem/fuzz_string_decoders
+    libfuzzer: true
+    timeout: 10

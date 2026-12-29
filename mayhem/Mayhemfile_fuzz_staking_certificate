@@ -1,0 +1,6 @@
+project: savantenvs/avalanchego
+target: fuzz_staking_certificate
+cmds:
+  - cmd: /mayhem/fuzz_staking_certificate
+    libfuzzer: true
+    timeout: 10

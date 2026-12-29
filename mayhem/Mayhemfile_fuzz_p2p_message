@@ -1,0 +1,6 @@
+project: savantenvs/avalanchego
+target: fuzz_p2p_message
+cmds:
+  - cmd: /mayhem/fuzz_p2p_message
+    libfuzzer: true
+    timeout: 10

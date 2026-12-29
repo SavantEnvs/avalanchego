@@ -1,0 +1,6 @@
+project: savantenvs/avalanchego
+target: fuzz_bls_decode
+cmds:
+  - cmd: /mayhem/fuzz_bls_decode
+    libfuzzer: true
+    timeout: 10

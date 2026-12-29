@@ -1,0 +1,6 @@
+project: savantenvs/avalanchego
+target: fuzz_warp_message
+cmds:
+  - cmd: /mayhem/fuzz_warp_message
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,6 @@
+project: savantenvs/avalanchego
+target: fuzz_bloom_parse
+cmds:
+  - cmd: /mayhem/fuzz_bloom_parse
+    libfuzzer: true
+    timeout: 10

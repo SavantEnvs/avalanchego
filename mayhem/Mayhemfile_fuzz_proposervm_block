@@ -1,0 +1,6 @@
+project: savantenvs/avalanchego
+target: fuzz_proposervm_block
+cmds:
+  - cmd: /mayhem/fuzz_proposervm_block
+    libfuzzer: true
+    timeout: 10
